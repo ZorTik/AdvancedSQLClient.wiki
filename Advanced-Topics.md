@@ -17,12 +17,12 @@ public class Database {
         }
     }
 
-    public void saveObject() {
+    public void saveUser() {
         User user = new User("John", "Doe");
         QueryResult result = connection.save("users", user);
     }
 
-    public void loadObject() {
+    public void loadUser() {
         User user = connection.select()
                 .from("users")
                 .where().isEqual("firstname", "John")
