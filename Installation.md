@@ -1,5 +1,8 @@
+This guide requires you to have at least basic knowledge about what <a href="https://www.baeldung.com/ant-maven-gradle">Build Tools</a> are.
+Please read either <a href="https://www.tutorialspoint.com/gradle/index.htm">Gradle</a> or <a href="https://www.tutorialspoint.com/maven/index.htm">Maven</a> guide first.
+
 ## Gradle
-Add this project to your build path using Gradle with JitPack as represented below.<br>Download the sources from jitpack.
+Add this project to your build path using Gradle with JitPack as represented below. Download the sources from jitpack.
 ```
 repositories {
 	maven { url = 'https://jitpack.io' }
@@ -12,7 +15,7 @@ dependencies {
 ```
 
 ## Maven
-You can also use Maven with JitPack as seen below.<br>Download the sources from jitpack.
+You can also use Maven with JitPack as seen below. Download the sources from jitpack.
 ```
 <repositories>
 	<repository>
