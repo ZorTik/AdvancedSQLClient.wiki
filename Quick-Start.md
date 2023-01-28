@@ -61,4 +61,7 @@ if (!result3.isPresent()) {
 }
 ```
 
-Library supports variety of other queries, invokable in the SQLDatabaseConnection object.
+Library supports variety of other queries, invokable in the SQLDatabaseConnection object.<br>
+Don't forget to close the connection on **program exit**. Otherwise, the library manages it's connection automatically.
+
+`connection.disconnect();`
