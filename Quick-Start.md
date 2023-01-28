@@ -65,3 +65,6 @@ Library supports variety of other queries, invokable in the SQLDatabaseConnectio
 Don't forget to close the connection on **program exit**. Otherwise, the library manages it's connection automatically.
 
 `connection.disconnect();`
+
+## Get maximum from the library
+Now, if you are familiar with the basics, head up to the [Advanced Topics](https://github.com/ZorTik/AdvancedSQLClient/wiki/Advanced-Topics) section to learn the best this library can do! [🚀](https://emojipedia.org/rocket/)
