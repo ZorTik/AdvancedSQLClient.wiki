@@ -24,3 +24,18 @@ if (!connection.connect()) {
     System.exit(1);
 }
 ```
+
+### Create table
+For guide how to generate schema automatically, refer to [Advanced Topics](https://github.com/ZorTik/AdvancedSQLClient/wiki/Advanced-Topics)
+```java
+connection.exec(() ->
+        "CREATE TABLE IF NOT EXISTS users(" +
+        "firstname VARCHAR(32) PRIMARY KEY NOT NULL," +
+        "lastname VARCHAR(32) NOT NULL);");
+
+if (!result.isSuccessful()) {
+    System.out.println("Failed to create the table!");
+    System.out.println(result.getRejectMessage());
+    System.exit(1);
+}
+```
