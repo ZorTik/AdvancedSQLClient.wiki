@@ -40,7 +40,7 @@ if (!result.isSuccessful()) {
 }
 ```
 
-### Insert first data
+### Make first query
 ```java
 QueryResult result2 = connection.insert()
         .into("users", "firstname", "lastname")
