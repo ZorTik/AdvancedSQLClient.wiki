@@ -3,6 +3,6 @@ Welcome to the Advanced Topics! This category will show you some of the best fea
 
 ## Mapping to objects
 
-## Experimental: Prepared queries
+## Experimental: Queries gate
 
 ## Repository object
