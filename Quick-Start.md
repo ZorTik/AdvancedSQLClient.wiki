@@ -39,3 +39,17 @@ if (!result.isSuccessful()) {
     System.exit(1);
 }
 ```
+
+### Insert first data
+```java
+QueryResult result2 = connection.insert()
+        .into("users", "firstname", "lastname")
+        .values("John", "Doe")
+        .execute()
+```
+
+Library supports variety of queries, including:<br>
+`connection.select();`<br>
+`connection.update();`<br>
+`connection.delete();`<br>
+`connection.upsert();`<br>
