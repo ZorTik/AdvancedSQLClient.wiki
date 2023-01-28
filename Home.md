@@ -1,4 +1,4 @@
 Welcome to the AdvancedSQLClient wiki!
 
-## table of contents
+## Table of Contents
 <a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Installation">Installation</a>
