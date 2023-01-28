@@ -49,7 +49,8 @@ QueryResult result2 = connection.insert()
 ```
 
 Library supports variety of queries, including:<br>
-`connection.select();`<br>
-`connection.update();`<br>
-`connection.delete();`<br>
-`connection.upsert();`<br>
+
+Select: `connection.select();`<br>
+Update: `connection.update();`<br>
+Delete: `connection.delete();`<br>
+Upsert: `connection.upsert();`<br>
