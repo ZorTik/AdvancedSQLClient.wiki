@@ -48,9 +48,17 @@ QueryResult result2 = connection.insert()
         .execute()
 ```
 
-Library supports variety of queries, including:<br>
+### Select the data
+```java
+Optional<Row> result3 = connection.select()
+        .from("users")
+        .where().isEqual("firstname", "John")
+        .obtainOne();
 
-Select: `connection.select();`<br>
-Update: `connection.update();`<br>
-Delete: `connection.delete();`<br>
-Upsert: `connection.upsert();`<br>
+if (!result3.isPresent()) {
+    System.out.println("Where did John go?");
+    System.exit(1);
+}
+```
+
+Library supports variety of other queries, invokable in the SQLDatabaseConnection object.
