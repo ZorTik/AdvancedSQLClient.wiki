@@ -19,6 +19,11 @@ public class User {
 }
 ```
 
+### Create table
+```java
+connection.buildEntitySchema("users", User.class);
+```
+
 ### Make operations
 ```java
 public void saveUser() {
@@ -65,6 +70,3 @@ UsersGate gate = connection.createGate(UsersGate.class);
 QueryResult result = gate.saveUser(new User("John", "Doe"));
 User user = gate.getUser("John").orElse(null);
 ```
-
-
-## Repository object
