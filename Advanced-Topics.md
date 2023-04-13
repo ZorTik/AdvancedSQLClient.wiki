@@ -1,6 +1,3 @@
-Welcome to the Advanced Topics! This category will show you some of the best features that this library offers.
-
-
 ## Mapping to objects
 That's right! You can save and lolad objects from database using queries and map them automatically to Java objects. This section will show you how to do that.
 
