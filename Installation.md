@@ -6,15 +6,15 @@ After installing, we recommend reading [Quick Start](https://github.com/ZorTik/A
 ## Gradle
 Add this project to your build path using Gradle with JitPack as represented below. Download the sources from jitpack.
 <details open>
-<summary>Show me</summary>
+<summary>Code</summary>
 <br>
 
-```
+```gradle
 repositories {
 	maven { url = 'https://jitpack.io' }
 }
 ```
-```
+```gradle
 dependencies {
 	implementation 'com.github.ZorTik:AdvancedSQLClient:Tag'
 }
@@ -24,10 +24,10 @@ dependencies {
 ## Maven
 You can also use Maven with JitPack as seen below. Download the sources from jitpack.
 <details open>
-<summary>Show me</summary>
+<summary>Code</summary>
 <br>
 
-```
+```xml
 <repositories>
 	<repository>
 		<id>jitpack.io</id>
@@ -35,7 +35,7 @@ You can also use Maven with JitPack as seen below. Download the sources from jit
 	</repository>
 </repositories>
 ```
-```
+```xml
 <dependency>
 	<groupId>com.github.ZorTik</groupId>
 		<artifactId>AdvancedSQLClient</artifactId>
