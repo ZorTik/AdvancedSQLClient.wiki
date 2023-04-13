@@ -3,32 +3,35 @@ Welcome to the Advanced Topics! This category will show you some of the best fea
 
 ## Mapping to objects
 That's right! You can save and lolad objects from database using queries and map them automatically to Java objects. This section will show you how to do that.
+
+### Create Model
+
 ```java
-public class Database {
+public class User {
+    @PrimaryKey
+    private String firstname;
+    private String lastname;
 
-    class User {
-        @PrimaryKey
-        private String firstname;
-        private String lastname;
-
-        public User(String firstname, String lastname) {
-            this.firstname = firstname;
-            this.lastname = lastname;
-        }
+    public User(String firstname, String lastname) {
+        this.firstname = firstname;
+        this.lastname = lastname;
     }
+}
+```
 
-    public void saveUser() {
-        User user = new User("John", "Doe");
-        QueryResult result = connection.save("users", user);
-    }
+### Make operations
+```java
+public void saveUser() {
+    User user = new User("John", "Doe");
+    QueryResult result = connection.save("users", user);
+}
 
-    public void loadUser() {
-        User user = connection.select()
-                .from("users")
-                .where().isEqual("firstname", "John")
-                .obtainOne(User.class)
-                .orElse(null);
-    }
+public void loadUser() {
+    User user = connection.select()
+            .from("users")
+            .where().isEqual("firstname", "John")
+            .obtainOne(User.class)
+            .orElse(null);
 }
 ```
 
