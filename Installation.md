@@ -5,7 +5,7 @@ After installing, we recommend reading [Quick Start](https://github.com/ZorTik/A
 
 ## Gradle
 Add this project to your build path using Gradle with JitPack as represented below. Download the sources from jitpack.
-<details>
+<details open>
 <summary>Show me</summary>
 <br>
 
@@ -23,7 +23,7 @@ dependencies {
 
 ## Maven
 You can also use Maven with JitPack as seen below. Download the sources from jitpack.
-<details>
+<details open>
 <summary>Show me</summary>
 <br>
 
