@@ -43,3 +43,6 @@ You can also use Maven with JitPack as seen below. Download the sources from jit
 </dependency>
 ```
 </details>
+
+## Let's learn the basics
+Now, please head to [Quick Start](https://github.com/ZorTik/AdvancedSQLClient/wiki/Quick-Start).
