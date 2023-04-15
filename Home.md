@@ -6,5 +6,6 @@ There is a sorted list of this wiki's main sections. We recommend reading a **_Q
 
 <a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Installation">Installation</a><br>
 <a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Quick-Start">Quick Start</a><br>
-<a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects">Mapping to Objects</a>
+<a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects">Mapping to Objects</a><br>
+<a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Proxy-Gates">Proxy Gates</a><br>
 <a href="https://github.com/ZorTik/AdvancedSQLClient/wiki/Connection-Pool">Connection Pool</a>
