@@ -6,7 +6,7 @@ This is one of the latest and best things you can do with this library. You can 
 public interface UsersGate {
 
     @Save
-    QueryResult saveUser(User user);
+    QueryResult saveUser(User user); // Upsert
 
     @Select
     @Where(@Where.Condition(column = "firstname", value = "{First Name}"))
