@@ -23,7 +23,7 @@ public interface UsersGate {
 
 ### Create gate instance and make queries
 ```java
-UsersGate gate = connection.createGate(UsersGate.class);
+UsersGate gate = connection.createGate(UsersGate.class); // Save this somewhere for repeated usage
 QueryResult result = gate.saveUser(new User("John", "Doe"));
 User user = gate.getUser("John").orElse(null);
 ```
