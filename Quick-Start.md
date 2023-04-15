@@ -5,7 +5,7 @@ For installation instructions, please follow <a href="https://github.com/ZorTik/
 This part of the guide shows how to quicky start interacting with database using AdvancedSQLLib.<br>
 For advanced usage, refer to [Advanced Topics](https://github.com/ZorTik/AdvancedSQLClient/wiki/Advanced-Topics)
 
-### Prepare for connecting
+### Prepare connection
 ```java
 String address = "localhost";
 int port = 3306;
