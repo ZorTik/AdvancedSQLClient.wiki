@@ -19,7 +19,7 @@ public class User {
 ```java
 connection.buildEntitySchema("users", User.class);
 ```
-> For now, the library does not support migrations.
+> Migrations are planned feature
 
 ### Make operations
 ```java
