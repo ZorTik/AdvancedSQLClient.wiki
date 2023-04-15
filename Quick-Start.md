@@ -67,4 +67,4 @@ Don't forget to close the connection on **program exit**. Otherwise, the library
 `connection.disconnect();`
 
 ## Get maximum from the library
-Now, if you are familiar with the basics, head up to the [Mapping to Objects](https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects) section to learn more this library can do! [🚀](https://emojipedia.org/rocket/)
+Now, if you are familiar with the basics, head up to the [Mapping to Objects](https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects) section to learn more things this library can do! [🚀](https://emojipedia.org/rocket/)
