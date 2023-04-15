@@ -36,3 +36,5 @@ public void loadUser() {
             .orElse(null);
 }
 ```
+## Let's learn more
+Now, we present to you proxy gates! Please head to [Proxy Gates](https://github.com/ZorTik/AdvancedSQLClient/wiki/Proxy-Gates) to learn how to create repositories for performing queries.
