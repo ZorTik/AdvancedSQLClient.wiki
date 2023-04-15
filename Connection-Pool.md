@@ -20,9 +20,9 @@ So, when we have our connection pool, we can get first connection from the pool 
 SQLConnectionBuilder template = ...;
 
 SQLConnectionPool.Options options = new SQLConnectionPool.Options();
-options.setMaxConnections(10); // Connections limit in the pool.
-options.setBorrowObjectTimeout(5000L); // Timeout for borrowing objects from the pool.
-options.setBlockWhenExhausted(true); // Block or throw exception if the pool is exhausted.
+options.setMaxConnections(10);
+options.setBorrowObjectTimeout(5000L);
+options.setBlockWhenExhausted(true);
 
 SQLConnectionPool pool = new SQLConnectionPool(template, options);
 
