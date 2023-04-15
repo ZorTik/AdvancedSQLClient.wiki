@@ -33,3 +33,4 @@ try (SQLDatabaseConnection resource = pool.getResource()) {
     throw new RuntimeException(e);
 }
 ```
+> Don't forget to put the resource in try-with-resources statement or execute close(), to return the resource to the connection pool.
