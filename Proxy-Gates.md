@@ -32,7 +32,7 @@ User user = gate.getUser("John").orElse(null);
 <summary>Optionally set dynamic table</summary>
 
 ```java
-DatabaseRepository repository = connection.createGate(DatabaseRepository.class, new StatementMappingOptions.Builder()
+DatabaseRepository repository = connection.createGate(UsersGate.class, new StatementMappingOptions.Builder()
     .table("users")
     .build());
 ```
