@@ -14,6 +14,10 @@ public class User {
     }
 }
 ```
+⚠️
+The model needs to have at least:
+- One no args constructor
+- One all args constructor
 
 ### Create table
 ```java
