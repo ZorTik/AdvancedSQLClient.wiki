@@ -29,7 +29,7 @@ User user = gate.getUser("John").orElse(null);
 ```
 
 <details open>
-<summary>Optionally set dynamic table</summary>
+<summary>Dynamically set table name (Optional)</summary>
 
 ```java
 UsersGate gate = connection.createGate(UsersGate.class, new StatementMappingOptions.Builder()
