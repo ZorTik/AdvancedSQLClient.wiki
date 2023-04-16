@@ -1,6 +1,8 @@
 This guide requires you to have at least basic knowledge about what <a href="https://www.baeldung.com/ant-maven-gradle">Build Tools</a> are.
 Please read either <a href="https://www.tutorialspoint.com/gradle/index.htm">Gradle</a> or <a href="https://www.tutorialspoint.com/maven/index.htm">Maven</a> guide first.
 
+After you have the library installed, please visit [Quick Start](https://github.com/ZorTik/AdvancedSQLClient/wiki/Quick-Start).
+
 ## Gradle
 Add this project to your build path using Gradle with JitPack as represented below. Download the sources from jitpack.
 <details open>
