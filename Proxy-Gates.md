@@ -27,3 +27,13 @@ UsersGate gate = connection.createGate(UsersGate.class); // Save this somewhere 
 QueryResult result = gate.saveUser(new User("John", "Doe"));
 User user = gate.getUser("John").orElse(null);
 ```
+
+<details open>
+<summary>Optionally set dynamic table</summary>
+
+```java
+DatabaseRepository repository = connection.createGate(DatabaseRepository.class, new StatementMappingOptions.Builder()
+    .table("users")
+    .build());
+```
+</details>
