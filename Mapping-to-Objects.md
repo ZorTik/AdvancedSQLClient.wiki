@@ -15,7 +15,7 @@ public class User {
 }
 ```
 ⚠️
-The model needs to have at least:
+The model needs to have at least one of:
 - One no args constructor
 - One all args constructor
 
