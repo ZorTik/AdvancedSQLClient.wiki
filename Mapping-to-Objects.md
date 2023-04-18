@@ -16,7 +16,7 @@ public class User {
 ```
 ⚠️
 The model needs to have at least one of:
-- No args constructor
+- No args constructor (Recommended!)
 - All args constructor
 
 ### Create table
