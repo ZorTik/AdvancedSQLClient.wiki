@@ -20,6 +20,7 @@ public interface UsersGate {
     void deleteAll();
 }
 ```
+> The entity model needs to follow constructor requirements, as stated in [Mapping to Objects](https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects)
 
 ### Create gate instance and make queries
 ```java
