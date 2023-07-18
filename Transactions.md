@@ -4,3 +4,12 @@ To activate transaction mode, run:
 SQLDatabaseConnection connection = ...;
 Transaction transaction = connection.beginTransaction();
 ```
+
+You can perform variety of actions with the connection, including:
+```java
+transaction.commit(); // Commit the transaction
+transaction.rollback(); // Rollback changes
+transaction.close(); // Close transaction
+
+boolean notCommited = transaction.isActive(); // Transaction commit state
+```
