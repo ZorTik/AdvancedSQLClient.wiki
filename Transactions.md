@@ -21,7 +21,7 @@ You can create chain of queries in the transaction to be executed in queue. When
 Example of simple transaction flow usage:
 ```java
 // Your code
-String username = ...;
+String user = ...;
 int money = ...;
 int resources = ...;
 
@@ -31,11 +31,11 @@ Transaction transaction = connection.beginTransaction();
 UpdateQuery updateMoneyQuery = new UpdateQuery()
   .table("users_money")
   .set("money", money)
-  .where().isEqual("username", username);
+  .where().isEqual("username", user);
 UpdateQuery updateResourcesQuery = new UpdateQuery()
   .table("users_resources")
   .set("resources", resources)
-  .where().isEqual("username", username)
+  .where().isEqual("username", user)
 
 // Group of queries that depend on each other
 FlowResult result = transaction.flow()
