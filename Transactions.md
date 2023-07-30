@@ -35,10 +35,10 @@ UpdateQuery updateMoneyQuery = new UpdateQuery()
 UpdateQuery updateResourcesQuery = new UpdateQuery()
   .table("users_resources")
   .set("resources", resources)
-  .where().isEqual("username", user)
+  .where().isEqual("username", user);
 
 // Group of queries that depend on each other
-FlowResult result = transaction.flow()
+TransactionFlow.Result result = transaction.flow()
   .rollbackOnFailure(true) // Rollback all changes if error occurs
   .commitOnSuccess(true) // Commit transaction if every part succeeds
   .autoClose(true) // Close transaction after process
