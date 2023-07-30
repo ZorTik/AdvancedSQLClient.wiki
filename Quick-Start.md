@@ -26,7 +26,7 @@ if (!connection.connect()) {
 ```
 
 ### Create table
-For guide how to generate schema automatically, refer to [Advanced Topics](https://github.com/ZorTik/AdvancedSQLClient/wiki/Advanced-Topics)
+For guide how to generate schema automatically, refer to [Mapping to Objects](https://github.com/ZorTik/AdvancedSQLClient/wiki/Mapping-to-Objects#create-table)
 ```java
 connection.exec(() ->
         "CREATE TABLE IF NOT EXISTS users(" +
